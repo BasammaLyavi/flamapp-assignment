@@ -1,0 +1,32 @@
+# Android
+*.apk
+*.aar
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# NDK
+obj/
+libs/
+
+# Web/Node
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
