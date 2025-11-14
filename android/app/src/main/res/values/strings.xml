@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flamapp Image Processor</string>
+    <string name="process_image">Process Image</string>
+    <string name="camera_permission_denied">Camera permission denied</string>
+</resources>
